@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Samet Develi</title>
-  <meta name="description" content="Samet Develi: digital hardware (Verilog, RISC-V) and the Python that runs around it.">
+  <meta name="description" content="Samet Develi: computer vision, AI and Python backends.">
   <meta property="og:title" content="Samet Develi">
-  <meta property="og:description" content="From logic gates to the server behind the app.">
+  <meta property="og:description" content="From a few photos to software people can use.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#121416" media="(prefers-color-scheme: dark)">
@@ -33,14 +33,15 @@
   <main>
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-text">
-        <p class="eyebrow mono">Digital design · RISC-V · Python backends</p>
-        <h1 id="hero-title">From logic gates to the server behind the app.</h1>
+        <p class="eyebrow mono">Computer vision · AI · Python backends</p>
+        <h1 id="hero-title">From a few photos to software people can use.</h1>
         <p class="lead">I'm Samet, a fourth-year computer engineering student at Sakarya University of Applied
-          Sciences. I work on digital hardware (Verilog, RISC-V) and on the Python that runs around it. Most
-          recently: the backend and texture pipeline of a 3D nose simulation built in 24 hours.</p>
+          Sciences. I work on computer vision and AI, and on the Python backends that put them in front of people.
+          Most recently: the server and texture pipeline of a 3D nose simulation built in 24 hours.</p>
         <dl class="spec mono">
-          <div><dt>Focus</dt><dd>Digital design, RISC-V, Python backends</dd></div>
-          <div><dt>Base</dt><dd>Python, Verilog, C, Java</dd></div>
+          <div><dt>Focus</dt><dd>Computer vision, AI, Python backends</dd></div>
+          <div><dt>Base</dt><dd>Python, C / C++, Java</dd></div>
+          <div><dt>Earlier</dt><dd>Digital hardware: Verilog, RISC-V</dd></div>
           <div><dt>Degree</dt><dd>B.Sc. Computer Engineering, 4th year</dd></div>
           <div><dt>Latest</dt><dd><a href="#p01">3D nose simulation</a>, Dec 2026</dd></div>
         </dl>
@@ -51,37 +52,19 @@
       </div>
 
       <figure class="fig">
-        <svg class="wave" viewBox="0 0 520 250" role="img" aria-labelledby="wave-t">
-          <title id="wave-t">Timing diagram of a simplified AXI4-Lite write: address valid and ready meet on a clock edge, data is held, then the write response is raised.</title>
-          <g class="grid">
-            <line x1="150" y1="12" x2="150" y2="244"/><line x1="200" y1="12" x2="200" y2="244"/>
-            <line x1="300" y1="12" x2="300" y2="244"/><line x1="350" y1="12" x2="350" y2="244"/>
-            <line x1="400" y1="12" x2="400" y2="244"/><line x1="450" y1="12" x2="450" y2="244"/>
-          </g>
-          <line class="hs" x1="250" y1="12" x2="250" y2="244"/>
-          <g class="labels mono">
-            <text x="0" y="44">ACLK</text>
-            <text x="0" y="89">AWVALID</text>
-            <text x="0" y="134">AWREADY</text>
-            <text x="0" y="179">WDATA</text>
-            <text x="0" y="224">BVALID</text>
-          </g>
-          <g class="sig">
-            <path d="M100 52V28H125V52H150V28H175V52H200V28H225V52H250V28H275V52H300V28H325V52H350V28H375V52H400V28H425V52H450V28H475V52H500"/>
-            <path d="M100 97H152V73H252V97H500"/>
-            <path d="M100 142H202V118H252V142H500"/>
-            <path class="bus-x" d="M100 167H146M100 183H146"/>
-            <path d="M146 167L154 183M146 183L154 167M154 167H296L304 183M154 183H296L304 167"/>
-            <path class="bus-x" d="M304 167H500M304 183H500"/>
-            <path class="accent" d="M100 232H302V208H352V232H500"/>
-          </g>
-          <text class="bus-v mono" x="225" y="180" text-anchor="middle">0x0000_00A5</text>
-          <g class="mono hs-label">
-            <circle cx="250" cy="118" r="4"/>
-            <text x="258" y="114">handshake</text>
-          </g>
+        <svg class="pipe" viewBox="0 0 520 250" role="img" aria-labelledby="pipe-t">
+          <title id="pipe-t">The 3D nose simulation pipeline in five steps: photos, landmarks, head fit, texture bake, server to viewer. The last two are my part.</title>
+          <g><rect x="44" y="14" width="456" height="34" rx="6"/><text class="n mono" x="0" y="36">01</text><text class="t" x="60" y="36">Photos</text><text class="s mono" x="484" y="36" text-anchor="end">front, ±45°, ±90°</text></g>
+          <path class="arr" d="M64 48V60"/>
+          <g><rect x="44" y="60" width="456" height="34" rx="6"/><text class="n mono" x="0" y="82">02</text><text class="t" x="60" y="82">Landmarks</text><text class="s mono" x="484" y="82" text-anchor="end">MediaPipe</text></g>
+          <path class="arr" d="M64 94V106"/>
+          <g><rect x="44" y="106" width="456" height="34" rx="6"/><text class="n mono" x="0" y="128">03</text><text class="t" x="60" y="128">Head fit</text><text class="s mono" x="484" y="128" text-anchor="end">FLAME, MoGe-2</text></g>
+          <path class="arr" d="M64 140V152"/>
+          <g class="mine"><rect x="44" y="152" width="456" height="34" rx="6"/><text class="n mono" x="0" y="174">04</text><text class="t" x="60" y="174">Texture bake</text><text class="s mono" x="390" y="174" text-anchor="end">from the photos</text><text class="m mono" x="484" y="174" text-anchor="end">my part</text></g>
+          <path class="arr" d="M64 186V198"/>
+          <g class="mine"><rect x="44" y="198" width="456" height="34" rx="6"/><text class="n mono" x="0" y="220">05</text><text class="t" x="60" y="220">Server to viewer</text><text class="s mono" x="390" y="220" text-anchor="end">FastAPI, three.js</text><text class="m mono" x="484" y="220" text-anchor="end">my part</text></g>
         </svg>
-        <figcaption class="mono">Fig. 1 · AXI4-Lite write, simplified</figcaption>
+        <figcaption class="mono">Fig. 1 · Photos to a 3D head, my part highlighted</figcaption>
       </figure>
     </section>
 
@@ -109,43 +92,44 @@
         </div>
       </article>
 
-      <article class="proj">
-        <p class="num mono">02</p>
-        <div>
+        <article class="proj">
+          <p class="num mono">02</p>
+          <div>
+          <h3><a href="https://github.com/AbdulsametDeveli/tcdd-koltuk-takip">TCDD seat tracker</a></h3>
+          <p class="tags mono">Python · Telegram</p>
+          <p>A personal Telegram bot that messages you when a seat frees up on a TCDD train.</p>
+          </div>
+        </article>
+
+        <article class="proj">
+          <p class="num mono">03</p>
+          <div>
+          <h3><a href="https://github.com/AbdulsametDeveli/Chelebi">Chelebi</a></h3>
+          <p class="tags mono">Java · Android · Firebase</p>
+          <p>An Android app for sharing nature spots (waterfalls, camp sites, trails) on a map, with ratings,
+            favourites, hazard reports and a moderation panel.</p>
+          </div>
+        </article>
+
+      <h3 class="sub mono">Earlier: digital hardware</h3>
+      <p class="note">Where I started: Verilog and RISC-V. No longer my main focus.</p>
+      <div class="small-grid">
+      <article class="card">
+        <p class="num mono">04</p>
           <h3><a href="https://github.com/AbdulsametDeveli/Picorv32-rv32i-Toolchain">PicoRV32 RV32I toolchain</a></h3>
           <p class="tags mono">C · Verilog · Python · Team project</p>
           <p>An assembler and linker in C. RV32I assembly goes in; object files come out, then
             <code>.hex</code>, <code>.mem</code>, <code>.bin</code> and <code>.map</code> images for a PicoRV32
             core on an FPGA. Comes with tests and a GUI.</p>
-        </div>
       </article>
-
-      <article class="proj">
-        <p class="num mono">03</p>
-        <div>
+      <article class="card">
+        <p class="num mono">05</p>
           <h3><a href="https://github.com/AbdulsametDeveli/axi-lite-peripherals">AXI-Lite peripherals</a></h3>
           <p class="tags mono">Verilog</p>
           <p>GPIO, I2C (master and slave on one bus) and a timer with prescaler, auto-reload and interrupt, each
             behind an AXI4-Lite interface and each with an Icarus Verilog testbench. A learning project: no board
             constraints or timing closure.</p>
-        </div>
       </article>
-
-      <h3 class="sub mono">Smaller projects</h3>
-      <div class="small-grid">
-        <article class="card">
-          <p class="num mono">04</p>
-          <h3><a href="https://github.com/AbdulsametDeveli/tcdd-koltuk-takip">TCDD seat tracker</a></h3>
-          <p class="tags mono">Python · Telegram</p>
-          <p>A personal Telegram bot that messages you when a seat frees up on a TCDD train.</p>
-        </article>
-        <article class="card">
-          <p class="num mono">05</p>
-          <h3><a href="https://github.com/AbdulsametDeveli/Chelebi">Chelebi</a></h3>
-          <p class="tags mono">Java · Android · Firebase</p>
-          <p>An Android app for sharing nature spots (waterfalls, camp sites, trails) on a map, with ratings,
-            favourites, hazard reports and a moderation panel.</p>
-        </article>
       </div>
     </section>
 
@@ -225,9 +209,9 @@
 
       <h3 class="sub mono">Skills and languages</h3>
       <dl class="spec mono skills">
-        <div><dt>Advanced</dt><dd>Verilog, VHDL <span class="lvl">intermediate to advanced</span></dd></div>
-        <div><dt>Working</dt><dd>Python, C / C++, HTML / CSS <span class="lvl">basic to intermediate</span></dd></div>
-        <div><dt>Basic</dt><dd>Arduino</dd></div>
+        <div><dt>Software</dt><dd>Python, C / C++, HTML / CSS <span class="lvl">basic to intermediate</span></dd></div>
+        <div><dt>Hardware</dt><dd>Verilog, VHDL <span class="lvl">intermediate to advanced, earlier focus</span></dd></div>
+        <div><dt>Also</dt><dd>Arduino <span class="lvl">basic</span></dd></div>
         <div><dt>Languages</dt><dd>English <span class="lvl">A2</span></dd></div>
       </dl>
     </section>

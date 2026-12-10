@@ -62,7 +62,7 @@ code { font-family: var(--mono); font-size: 0.88em; background: var(--faint); pa
 /* Hero */
 .hero { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 80px; }
 .eyebrow { margin: 0 0 18px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
-h1 { margin: 0; font-size: clamp(2.3rem, 5.2vw, 4rem); line-height: 1.04; letter-spacing: -0.025em; font-weight: 760; max-width: 13ch; }
+h1 { margin: 0; font-size: clamp(2.3rem, 5.2vw, 4rem); line-height: 1.04; letter-spacing: -0.025em; font-weight: 760; max-width: 15ch; }
 .lead { margin: 24px 0 0; font-size: 19px; color: var(--muted); max-width: 52ch; }
 
 .spec { margin: 32px 0 0; font-size: 14px; border-top: 1px solid var(--rule); max-width: 520px; }
@@ -82,6 +82,16 @@ h1 { margin: 0; font-size: clamp(2.3rem, 5.2vw, 4rem); line-height: 1.04; letter
 .wave .bus-v { font-size: 11.5px; fill: var(--ink); }
 .wave .hs-label circle { fill: var(--accent); }
 .wave .hs-label text { font-size: 11px; fill: var(--accent); }
+
+.pipe { display: block; width: 100%; height: auto; }
+.pipe rect { fill: none; stroke: var(--rule); stroke-width: 1.5; }
+.pipe .mine rect { fill: var(--accent-soft); stroke: var(--accent); }
+.pipe .n { font-size: 12px; fill: var(--muted); }
+.pipe .mine .n, .pipe .m { fill: var(--accent); }
+.pipe .t { font-size: 15px; font-weight: 650; fill: var(--ink); }
+.pipe .s { font-size: 11.5px; fill: var(--muted); }
+.pipe .m { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+.pipe .arr { stroke: var(--muted); stroke-width: 1.5; }
 
 /* Sections */
 .section { padding-top: 56px; padding-bottom: 24px; }
@@ -125,6 +135,7 @@ h2 .idx { font-size: 14px; color: var(--accent); font-weight: 500; letter-spacin
 .tl.compact .org { margin-bottom: 0; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
 .two .sub { margin-bottom: 0; }
+.sub + .note { margin-top: -8px; }
 .skills { max-width: none; margin-top: 12px; }
 .skills div { grid-template-columns: 120px 1fr; }
 .skills .lvl { color: var(--muted); margin-left: 10px; font-size: 12.5px; }
