@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samet Develi</title>
+  <meta name="description" content="Samet Develi: digital hardware (Verilog, RISC-V) and the Python that runs around it.">
+  <meta property="og:title" content="Samet Develi">
+  <meta property="og:description" content="From logic gates to the server behind the app.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121416" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a54a18'/%3E%3Cpath d='M5 21h6V11h6v10h5V11h5' stroke='%23fff' stroke-width='3' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#">Samet Develi</a>
+      <nav aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#team">Team repos</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/AbdulsametDeveli">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="eyebrow mono">Digital design · RISC-V · Python backends</p>
+        <h1 id="hero-title">From logic gates to the server behind the app.</h1>
+        <p class="lead">I'm Samet. I work on digital hardware (Verilog, RISC-V) and on the Python that runs
+          around it. Most recently: the backend and texture pipeline of a 3D nose simulation built in 24 hours.</p>
+        <dl class="spec mono">
+          <div><dt>Focus</dt><dd>Digital design, RISC-V, Python backends</dd></div>
+          <div><dt>Base</dt><dd>Python, Verilog, C, Java</dd></div>
+          <div><dt>Latest</dt><dd><a href="#p01">3D nose simulation</a>, Dec 2026</dd></div>
+        </dl>
+      </div>
+
+      <figure class="fig">
+        <svg class="wave" viewBox="0 0 520 250" role="img" aria-labelledby="wave-t">
+          <title id="wave-t">Timing diagram of a simplified AXI4-Lite write: address valid and ready meet on a clock edge, data is held, then the write response is raised.</title>
+          <g class="grid">
+            <line x1="150" y1="12" x2="150" y2="244"/><line x1="200" y1="12" x2="200" y2="244"/>
+            <line x1="300" y1="12" x2="300" y2="244"/><line x1="350" y1="12" x2="350" y2="244"/>
+            <line x1="400" y1="12" x2="400" y2="244"/><line x1="450" y1="12" x2="450" y2="244"/>
+          </g>
+          <line class="hs" x1="250" y1="12" x2="250" y2="244"/>
+          <g class="labels mono">
+            <text x="0" y="44">ACLK</text>
+            <text x="0" y="89">AWVALID</text>
+            <text x="0" y="134">AWREADY</text>
+            <text x="0" y="179">WDATA</text>
+            <text x="0" y="224">BVALID</text>
+          </g>
+          <g class="sig">
+            <path d="M100 52V28H125V52H150V28H175V52H200V28H225V52H250V28H275V52H300V28H325V52H350V28H375V52H400V28H425V52H450V28H475V52H500"/>
+            <path d="M100 97H152V73H252V97H500"/>
+            <path d="M100 142H202V118H252V142H500"/>
+            <path class="bus-x" d="M100 167H146M100 183H146"/>
+            <path d="M146 167L154 183M146 183L154 167M154 167H296L304 183M154 183H296L304 167"/>
+            <path class="bus-x" d="M304 167H500M304 183H500"/>
+            <path class="accent" d="M100 232H302V208H352V232H500"/>
+          </g>
+          <text class="bus-v mono" x="225" y="180" text-anchor="middle">0x0000_00A5</text>
+          <g class="mono hs-label">
+            <circle cx="250" cy="118" r="4"/>
+            <text x="258" y="114">handshake</text>
+          </g>
+        </svg>
+        <figcaption class="mono">Fig. 1 · AXI4-Lite write, simplified</figcaption>
+      </figure>
+    </section>
+
+    <section id="work" class="wrap section" aria-labelledby="work-title">
+      <h2 id="work-title"><span class="idx mono">01</span>Selected work</h2>
+
+      <article class="proj featured" id="p01">
+        <p class="num mono">01</p>
+        <div>
+          <h3><a href="https://github.com/talhacaglar/Marmara-Bolgesi-Hackathon">3D nose simulation</a></h3>
+          <p class="tags mono">Python · FastAPI · three.js · Hackathon</p>
+          <p>Marmara Region AI Hackathon, 24 hours, team of four. A few phone photos become a textured 3D head
+            whose nose you can reshape in millimetres and degrees, all running on a local machine. In our runs a
+            model was on screen 23 to 40 seconds after upload, on a laptop RTX 4060.</p>
+          <p class="mypart"><span class="mono">My part</span> The server and the texture pipeline: baking the
+            photos into the model's texture, fixing ears, neck and hairline, and the fallback levels that keep a
+            model on screen when a step fails.</p>
+          <figure class="shot">
+            <img src="assets/nose-sim.jpg" width="1400" height="788" loading="lazy"
+                 alt="The app showing the same textured 3D head twice, before and after, with nose sliders in millimetres and degrees on the right.">
+            <figcaption>Before and after, side by side. Demo head:
+              <a href="https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith">Infinite, 3D Head Scan by Lee Perry-Smith</a>
+              (triplegangers.com), <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="proj">
+        <p class="num mono">02</p>
+        <div>
+          <h3><a href="https://github.com/AbdulsametDeveli/Picorv32-rv32i-Toolchain">PicoRV32 RV32I toolchain</a></h3>
+          <p class="tags mono">C · Verilog · Python · Team project</p>
+          <p>An assembler and linker in C. RV32I assembly goes in; object files come out, then
+            <code>.hex</code>, <code>.mem</code>, <code>.bin</code> and <code>.map</code> images for a PicoRV32
+            core on an FPGA. Comes with tests and a GUI.</p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <p class="num mono">03</p>
+        <div>
+          <h3><a href="https://github.com/AbdulsametDeveli/axi-lite-peripherals">AXI-Lite peripherals</a></h3>
+          <p class="tags mono">Verilog</p>
+          <p>GPIO, I2C (master and slave on one bus) and a timer with prescaler, auto-reload and interrupt, each
+            behind an AXI4-Lite interface and each with an Icarus Verilog testbench. A learning project: no board
+            constraints or timing closure.</p>
+        </div>
+      </article>
+
+      <h3 class="sub mono">Smaller projects</h3>
+      <div class="small-grid">
+        <article class="card">
+          <p class="num mono">04</p>
+          <h3><a href="https://github.com/AbdulsametDeveli/tcdd-koltuk-takip">TCDD seat tracker</a></h3>
+          <p class="tags mono">Python · Telegram</p>
+          <p>A personal Telegram bot that messages you when a seat frees up on a TCDD train.</p>
+        </article>
+        <article class="card">
+          <p class="num mono">05</p>
+          <h3><a href="https://github.com/AbdulsametDeveli/Chelebi">Chelebi</a></h3>
+          <p class="tags mono">Java · Android · Firebase</p>
+          <p>An Android app for sharing nature spots (waterfalls, camp sites, trails) on a map, with ratings,
+            favourites, hazard reports and a moderation panel.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="team" class="wrap section" aria-labelledby="team-title">
+      <h2 id="team-title"><span class="idx mono">02</span>Team repositories</h2>
+      <p class="note">Repositories owned by teammates, where my commits are on the main branch.</p>
+      <table class="team">
+        <thead>
+          <tr><th scope="col">Repository</th><th scope="col">My commits</th><th scope="col">Contribution</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="https://github.com/talhacaglar/Marmara-Bolgesi-Hackathon">Marmara-Bolgesi-Hackathon</a></td>
+            <td class="mono">17<span class="m-only"> commits</span></td>
+            <td>Server, texture pipeline, upload checks and the viewer's lighting.</td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/talhacaglar/rv32i-assembler-linker">rv32i-assembler-linker</a></td>
+            <td class="mono">1<span class="m-only"> commit</span></td>
+            <td>README fix.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact" class="wrap section contact" aria-labelledby="contact-title">
+      <h2 id="contact-title"><span class="idx mono">03</span>Contact</h2>
+      <p>Open an issue on any repository, or find me on GitHub.</p>
+      <a class="button" href="https://github.com/AbdulsametDeveli">github.com/AbdulsametDeveli <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="wrap foot mono">
+    <span>© 2026 Samet Develi</span>
+    <span>Plain HTML and CSS on GitHub Pages</span>
+  </footer>
+</body>
+</html>
